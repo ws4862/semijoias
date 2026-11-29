@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f8f5ef"><meta name="description" content="Semijoias escolhidas com carinho por Márcia.">
+  <title>Márcia Semijoias | Elegância em cada detalhe</title><link rel="icon" type="image/png" href="/icone.png">
+  <link rel="stylesheet" href="/static/site.css">
+</head>
+<body>
+<header class="site-header"><a class="brand" href="/index.html"><img src="/icone.png" alt="" onerror="this.style.display='none'"><span>Márcia <i>Semijoias</i></span></a><nav><a href="#inicio">Início</a><a href="#colecao">Coleção</a><a href="#sobre">Nossa história</a></nav><button class="cart-trigger" id="cartOpen" aria-label="Abrir carrinho">Sacola <span id="cartCount">0</span></button></header>
+<main>
+<section class="hero" id="inicio"><div class="hero-copy"><span class="eyebrow">BELEZA NOS DETALHES</span><h1>Um brilho especial<br>para cada momento.</h1><p>Peças escolhidas com carinho para acompanhar você com elegância, todos os dias.</p><a class="button button-dark" href="#colecao">Descubra a coleção <span>↗</span></a><div class="hero-note"><span>✦</span> Um carinho em forma de semijoia</div></div><div class="hero-art"><div class="hero-orb"></div><div class="hero-jewel">✧</div><span class="hero-caption">COLEÇÃO COM CARINHO · 2026</span></div></section>
+<section class="promise"><div>✦ Peças selecionadas</div><div>♡ Atendimento acolhedor</div><div>✧ Beleza para todos os dias</div></section>
+<section class="collection section-wrap" id="colecao"><div class="section-heading"><div><span class="eyebrow">ESCOLHIDAS PARA VOCÊ</span><h2>Nossa coleção</h2></div><p>Encontre aquele detalhe que tem tudo a ver com você.</p></div><div class="collection-tools"><div class="category-row" id="categories"></div><label class="search-box"><span aria-hidden="true">⌕</span><input id="productSearch" type="search" placeholder="Pesquisar produtos…" aria-label="Pesquisar produtos" autocomplete="off"><button id="clearSearch" type="button" aria-label="Limpar pesquisa" hidden>×</button></label></div><div class="search-feedback" id="searchFeedback" aria-live="polite"></div><div class="product-grid" id="products"><div class="loading">Carregando a coleção…</div></div></section>
+<section class="about" id="sobre"><div class="about-mark">M<span>✦</span></div><div><span class="eyebrow">COM CARINHO, MÁRCIA</span><h2>Pequenos detalhes.<br>Memórias especiais.</h2><p>Cada peça é escolhida com atenção para celebrar sua beleza, seu jeito e os momentos que merecem brilhar.</p></div></section>
+</main>
+<footer class="site-footer"><a class="brand" href="#inicio"><img src="/icone.png" alt="" onerror="this.style.display='none'"><span>Márcia <i>Semijoias</i></span></a><p>Um brilho especial para acompanhar você.</p><div class="footer-bottom"><span>© <span id="year"></span> Márcia Semijoias</span><span>Feito com carinho ♡</span><a href="/adm">Acesso administrativo</a></div></footer>
+<div class="overlay" id="overlay"></div><aside class="cart-drawer" id="cartDrawer" aria-label="Sacola de compras"><div class="drawer-head"><div><span class="eyebrow">SELEÇÃO ESPECIAL</span><h2>Sua sacola</h2></div><button class="icon-button" id="cartClose" aria-label="Fechar">×</button></div><div class="cart-items" id="cartItems"></div><div class="cart-bottom"><div class="cart-total"><span>Subtotal</span><strong id="cartTotal">R$ 0,00</strong></div><div class="checkout-placeholder"><span>♡</span><div><b>Aqui ficará o pagamento e o endereço</b><small>Esta etapa será disponibilizada em breve.</small></div></div><button class="button button-dark button-full" id="checkoutButton" disabled>Finalizar pedido em breve</button></div></aside>
+<div class="modal-backdrop" id="productModal"><section class="product-modal"><button class="icon-button modal-close" id="modalClose" aria-label="Fechar">×</button><div id="modalContent"></div></section></div>
+<div class="toast" id="toast" role="status"></div><script src="/static/store.js" defer></script>
+</body></html>

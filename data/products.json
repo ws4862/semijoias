@@ -1,0 +1,368 @@
+[
+  {
+    "id": "argola-dourada",
+    "name": "Argola Aurora",
+    "category": "Brincos",
+    "price": 89.9,
+    "description": "Argolas delicadas com banho dourado e brilho atemporal.",
+    "images": [
+      "https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=1200&q=85"
+    ],
+    "options": [
+      {
+        "name": "Dourado",
+        "image": "https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=500&q=80"
+      },
+      {
+        "name": "Prateado",
+        "image": "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=500&q=80"
+      }
+    ],
+    "questions": [
+      {
+        "label": "Qual tamanho prefere?",
+        "type": "select",
+        "options": [
+          "Pequeno",
+          "Médio",
+          "Grande"
+        ]
+      },
+      {
+        "label": "Observações para o pedido",
+        "type": "text",
+        "options": []
+      }
+    ]
+  },
+  {
+    "id": "colar-luz",
+    "name": "Colar Luz",
+    "category": "Colares",
+    "price": 119.9,
+    "description": "Um toque de luz para acompanhar seus momentos especiais.",
+    "images": [
+      "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=1200&q=85",
+      "https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=1200&q=85"
+    ],
+    "options": [
+      {
+        "name": "Dourado",
+        "image": "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=500&q=80"
+      },
+      {
+        "name": "Prateado",
+        "image": "https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=500&q=80"
+      }
+    ],
+    "questions": [
+      {
+        "label": "É para presente?",
+        "type": "select",
+        "options": [
+          "Sim",
+          "Não"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pulseira-elo",
+    "name": "Pulseira Elo",
+    "category": "Pulseiras",
+    "price": 99.9,
+    "description": "Elegante, versátil e perfeita para presentear.",
+    "images": [
+      "https://images.unsplash.com/photo-1611085583191-a3b181a88401?auto=format&fit=crop&w=1200&q=85"
+    ],
+    "options": [
+      {
+        "name": "Dourado",
+        "image": "https://images.unsplash.com/photo-1611085583191-a3b181a88401?auto=format&fit=crop&w=500&q=80"
+      },
+      {
+        "name": "Prateado",
+        "image": "https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=500&q=80"
+      }
+    ],
+    "questions": [
+      {
+        "label": "Tamanho do pulso ou observação",
+        "type": "text",
+        "options": []
+      }
+    ]
+  },
+  {
+    "id": "anel-serena",
+    "name": "Anel Serena",
+    "category": "Anéis",
+    "price": 74.9,
+    "description": "Design delicado com brilho discreto para todos os dias.",
+    "images": [
+      "https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=1200&q=85",
+      "https://images.unsplash.com/photo-1630019852942-f89202989a59?auto=format&fit=crop&w=1200&q=85"
+    ],
+    "options": [
+      {
+        "name": "Dourado",
+        "image": "https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=500&q=80"
+      },
+      {
+        "name": "Prateado",
+        "image": "https://images.unsplash.com/photo-1630019852942-f89202989a59?auto=format&fit=crop&w=500&q=80"
+      }
+    ],
+    "questions": [
+      {
+        "label": "Qual numeração?",
+        "type": "select",
+        "options": [
+          "14",
+          "16",
+          "18",
+          "20",
+          "22"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "brinco-gota",
+    "name": "Brinco Gota de Luz",
+    "category": "Brincos",
+    "price": 69.9,
+    "description": "Um formato clássico com acabamento luminoso e elegante.",
+    "images": [
+      "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=1200&q=85"
+    ],
+    "options": [
+      {
+        "name": "Dourado",
+        "image": "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=500&q=80"
+      },
+      {
+        "name": "Prateado",
+        "image": "https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?auto=format&fit=crop&w=500&q=80"
+      }
+    ],
+    "questions": [
+      {
+        "label": "Prefere embalagem para presente?",
+        "type": "select",
+        "options": [
+          "Sim",
+          "Não"
+        ]
+      },
+      {
+        "label": "Escreva um recado para acompanhar",
+        "type": "text",
+        "options": []
+      }
+    ]
+  },
+  {
+    "id": "colar-ponto-de-luz",
+    "name": "Colar Ponto de Luz",
+    "category": "Colares",
+    "price": 109.9,
+    "description": "Uma peça delicada que ilumina o colo com simplicidade.",
+    "images": [
+      "https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=1200&q=85"
+    ],
+    "options": [
+      {
+        "name": "Dourado",
+        "image": "https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=500&q=80"
+      },
+      {
+        "name": "Prateado",
+        "image": "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=500&q=80"
+      }
+    ],
+    "questions": [
+      {
+        "label": "Comprimento preferido",
+        "type": "select",
+        "options": [
+          "Curto",
+          "Médio",
+          "Longo"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pulseira-charme",
+    "name": "Pulseira Charme",
+    "category": "Pulseiras",
+    "price": 84.9,
+    "description": "Um toque romântico e delicado para compor seu visual.",
+    "images": [
+      "https://images.unsplash.com/photo-1611085583191-a3b181a88401?auto=format&fit=crop&w=1200&q=85",
+      "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=1200&q=85"
+    ],
+    "options": [
+      {
+        "name": "Dourado",
+        "image": "https://images.unsplash.com/photo-1611085583191-a3b181a88401?auto=format&fit=crop&w=500&q=80"
+      },
+      {
+        "name": "Prateado",
+        "image": "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=500&q=80"
+      }
+    ],
+    "questions": [
+      {
+        "label": "Deseja combinar com outra peça?",
+        "type": "text",
+        "options": []
+      }
+    ]
+  },
+  {
+    "id": "anel-solitaire",
+    "name": "Anel Solitário Brisa",
+    "category": "Anéis",
+    "price": 94.9,
+    "description": "Brilho delicado em um modelo clássico e fácil de combinar.",
+    "images": [
+      "https://images.unsplash.com/photo-1630019852942-f89202989a59?auto=format&fit=crop&w=1200&q=85"
+    ],
+    "options": [
+      {
+        "name": "Dourado",
+        "image": "https://images.unsplash.com/photo-1630019852942-f89202989a59?auto=format&fit=crop&w=500&q=80"
+      },
+      {
+        "name": "Prateado",
+        "image": "https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=500&q=80"
+      }
+    ],
+    "questions": [
+      {
+        "label": "Qual numeração?",
+        "type": "select",
+        "options": [
+          "14",
+          "16",
+          "18",
+          "20",
+          "22"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "brinco-classico",
+    "name": "Brinco Clássico",
+    "category": "Brincos",
+    "price": 79.9,
+    "description": "Um par versátil para trazer delicadeza a qualquer ocasião.",
+    "images": [
+      "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=1200&q=85"
+    ],
+    "options": [
+      {
+        "name": "Dourado",
+        "image": "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=500&q=80"
+      },
+      {
+        "name": "Prateado",
+        "image": "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=500&q=80"
+      }
+    ],
+    "questions": [
+      {
+        "label": "Observações",
+        "type": "text",
+        "options": []
+      }
+    ]
+  },
+  {
+    "id": "colar-elos",
+    "name": "Colar Elos Dourados",
+    "category": "Colares",
+    "price": 129.9,
+    "description": "Elos elegantes em uma composição moderna e atemporal.",
+    "images": [
+      "https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?auto=format&fit=crop&w=1200&q=85"
+    ],
+    "options": [
+      {
+        "name": "Dourado",
+        "image": "https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?auto=format&fit=crop&w=500&q=80"
+      },
+      {
+        "name": "Prateado",
+        "image": "https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=500&q=80"
+      }
+    ],
+    "questions": []
+  },
+  {
+    "id": "conjunto-encanto",
+    "name": "Conjunto Encanto",
+    "category": "Conjuntos",
+    "price": 159.9,
+    "description": "Uma combinação harmoniosa para presentear ou celebrar você.",
+    "images": [
+      "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=1200&q=85",
+      "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=1200&q=85"
+    ],
+    "options": [
+      {
+        "name": "Dourado",
+        "image": "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=500&q=80"
+      },
+      {
+        "name": "Prateado",
+        "image": "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=500&q=80"
+      }
+    ],
+    "questions": [
+      {
+        "label": "Deseja embalagem para presente?",
+        "type": "select",
+        "options": [
+          "Sim",
+          "Não"
+        ]
+      },
+      {
+        "label": "Mensagem para o presente",
+        "type": "text",
+        "options": []
+      }
+    ]
+  },
+  {
+    "id": "bracelete-dourado",
+    "name": "Bracelete Dourado",
+    "category": "Pulseiras",
+    "price": 139.9,
+    "description": "Bracelete marcante com linhas limpas e acabamento refinado.",
+    "images": [
+      "https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=1200&q=85"
+    ],
+    "options": [
+      {
+        "name": "Dourado",
+        "image": "https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=500&q=80"
+      },
+      {
+        "name": "Prateado",
+        "image": "https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=500&q=80"
+      }
+    ],
+    "questions": [
+      {
+        "label": "Observações sobre tamanho",
+        "type": "text",
+        "options": []
+      }
+    ]
+  }
+]
